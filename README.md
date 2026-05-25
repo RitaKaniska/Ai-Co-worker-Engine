@@ -161,14 +161,6 @@ Example response shape:
 }
 ```
 
-## Why This Is Interview-Friendly
-
-- Clear orchestration boundaries that map directly to LangGraph
-- Stateful behavior through memory and trust evolution
-- RAG grounding over workplace policies and regional guidelines
-- Tool invocation for policy lookup, KPI calculation, and scenario simulation
-- Supervisor layer for jailbreak detection, loop prevention, and persona guidance
-
 ## Next Upgrade Paths
 
 - Replace local memory classes with Redis and FAISS/Pinecone adapters
